@@ -17,7 +17,7 @@ title: 为什么做开源，以及如何做开源
 
 # 关于我
 
-- 23级 熊桐睿 _Kerman <img src="https://github.com/kermanx.png" w-8 inline-block rounded />
+- 23级 熊桐睿 _Kerman <img src="https://github.com/kermanx.png" w-8 translate-y--1 ml-1 inline-block rounded />
 - github.com/kermanx
 
 <div h-12 />
@@ -27,6 +27,20 @@ title: 为什么做开源，以及如何做开源
 - 本分享偏**实用主义**，而<span border="b-2 black">单纯的爱好或者理想足以驱动你去做开源项目</span>
 
 - 本分享并不保证绝对客观
+
+---
+
+# 什么是开源
+
+- \{ Linux, PyTorch, Vue, Suzume壁纸生成器 \} $\subset$ 开源软件
+
+- 自由软件？免费软件？开放权重？假开源？
+
+- <carbon-logo-github /> GitHub = 开源?
+
+- 本质上是**协作**
+
+- 做开源 $\neq$ 只做开源
 
 ---
 
